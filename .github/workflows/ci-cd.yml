@@ -63,7 +63,7 @@ jobs:
           semgrep scan --config p/ci --config p/dockerfile --error --metrics=off /src
 
       - name: TruffleHog, deteccion de secretos en Git
-        uses: trufflesecurity/trufflehog@421026a6540c63cf143ef53a5859389d473e88da
+        uses: trufflesecurity/trufflehog@f0e85943d890fd2dd7752fa050cad4749bf4a954
         with:
           version: "3.99.0"
           extra_args: --results=verified,unknown
